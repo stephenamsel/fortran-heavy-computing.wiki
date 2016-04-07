@@ -6,4 +6,4 @@ So far, it contains
 
 Planned components include
 * A parallelization script for submission of perfectly parallel jobs to a cluster
-* An example of implementation of the scalable HYPRE Krylov solver in Fortran to accelerate linear modeling
+* [Code for an efficient finite element simulator](https://github.com/stephenamsel/fortran-heavy-computing/wiki/Simulator)
